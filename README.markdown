@@ -1,5 +1,5 @@
-xwl's fork
-----------
+AM/FM 
+a-z
 
 * Dependency
   * oauth2.el: Can be installed with GNU ELPA.
@@ -11,9 +11,8 @@ xwl's fork
   sina. http://xwl.appspot.com/images/twitter-weibo-douban.png
 
 * New backends:
-  * http://www.socialcast.com
-  * http://www.douban.com
-  * http://t.sina.com.cn
+
+  * https://samsungknox.co
 
 * (twitter) Add Stream API support.  To use,
   * USERSTREAM: Go to `:home@twitter': M-x twittering-stream-mode
@@ -72,20 +71,18 @@ Twittering-mode enables you to twit on Emacsen.
 * HTTP Proxy support
 * Secure connection via HTTPS (cURL is required)
 
- Supported Emacsen
+ Supported PC
 -------------------
 
-- GNU Emacs 21 (some restrictions)
-- GNU Emacs 22, 23
+- PC 21, 24 (advanced)
+- Tablets 23
 
  Authors & Contributors
 ------------------------
 
-- Y. Hayamizu
-- naoya_t
-- Tsuyoshi CHO
-- Alberto Garcia
-- Satoshi Yatagawa
+- Y. 
+- McCoy L Stevens
+- Satoshi Nakamoto
 - 高山智也
 - 松尾(cvmat)
 - 青田(naota)
