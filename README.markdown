@@ -1,4 +1,4 @@
-xwl's fork
+AM/FM 
 ----------
 
 * Dependency
@@ -75,17 +75,15 @@ Twittering-mode enables you to twit on Emacsen.
  Supported Emacsen
 -------------------
 
-- GNU Emacs 21 (some restrictions)
+- GNU Emacs 21, 24 (advanced)
 - GNU Emacs 22, 23
 
  Authors & Contributors
 ------------------------
 
-- Y. Hayamizu
-- naoya_t
-- Tsuyoshi CHO
-- Alberto Garcia
-- Satoshi Yatagawa
+- Y. 
+- McCoy L Stevens
+- Satoshi Nakamoto
 - 高山智也
 - 松尾(cvmat)
 - 青田(naota)
